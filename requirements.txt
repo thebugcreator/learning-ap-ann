@@ -1,0 +1,7 @@
+polars > 1.0.0
+numpy 
+tqdm
+transformers
+torch
+accelerate
+scikit-learn

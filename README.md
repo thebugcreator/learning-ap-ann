@@ -1,1 +1,1 @@
-# learning-ap-ann
+# Learning AP with lightweight ANNs
